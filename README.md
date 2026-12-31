@@ -1,8 +1,6 @@
 # LegacyVR
 
-A free VR mod for Minecraft Legacy Console Edition on Windows. **This is only the mod. The game is not included**, and you need your own copy of it.
-
-## Works with
+A free VR mod for Minecraft Legacy Console Edition on Windows. 
 
 - Legacy Revelations (from the Emerald Legacy Launcher)
 - Minecraft: Lost Legacy (from the Emerald Legacy Launcher)
