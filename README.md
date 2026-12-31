@@ -18,14 +18,12 @@ You also need a VR headset that works with a PC, and SteamVR or Meta Quest Link.
 
 `START HERE.txt` in the zip explains every step, the controls and what to do if something goes wrong. Windows may warn about the files, because they are not signed.
 
-## What it does
+## What the mod does:
 
-- True-to-life scale: a block is 1 metre, and your floor is the game's floor
-- Mine, fight, block, shoot a bow, eat and climb with your own hands
+- Adds VR support to Mc:LCE, works with The Emerald Launcher, Lost Legacy, and Legacy Revelations.. I hope to get it working with Neolegacy.
+- Mine, fight, block, with your own hands
 - Walk around your room, or use smooth walking, step turning or teleport
 - Laser pointer and a keyboard inside the headset
 - Multiplayer with lobby codes, where players see each other's hands move
-
-New versions are tested with a simulated headset first, so please report what you find on a real one.
 
 This is a fan project. It is not made, approved or supported by Mojang, Microsoft or 4J Studios.
